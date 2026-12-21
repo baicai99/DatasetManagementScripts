@@ -158,4 +158,4 @@ python core/run.py
 
 ## 许可证
 
-本项目采用MIT许可证。有关详细信息，请参阅LICENSE文件。
+本项目采用 MIT + NO CLAUDE License (MITNC-1.0) 许可证。有关详细信息，请参阅 LICENSE 文件。
