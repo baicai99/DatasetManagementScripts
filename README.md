@@ -158,4 +158,4 @@ Contributions of new tools or improvements to existing tools are welcome. Please
 
 ## License
 
-This project is licensed under the MIT License. For more information, please refer to the LICENSE file.
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0). For more information, please refer to the LICENSE file.
